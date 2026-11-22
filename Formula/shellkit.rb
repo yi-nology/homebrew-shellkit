@@ -5,9 +5,9 @@
 class Shellkit < Formula
   desc "Bash library and project scaffolding generator (Bash 3.2 baseline)"
   homepage "https://yi-nology.github.io/shellkit/"
-  version "1.7.0"
-  url "https://github.com/yi-nology/shellkit/releases/download/v1.7.0/shellkit-1.7.0.tar.gz"
-  sha256 "7aae0ec73b95cfd61c49c6cdafb240f66bb272d2258e9d824d499236dbe8f316"
+  version "1.8.0"
+  url "https://github.com/yi-nology/shellkit/releases/download/v1.8.0/shellkit-1.8.0.tar.gz"
+  sha256 "965b6584aa25dcbce47c02f1e0a31632a972c8210a038e7901f79b024cc793cd"
 
   def install
     # 库、模板、语言包、文档、skill 包 —— CLI 靠自己在旁边的目录里找它们
